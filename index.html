@@ -11,6 +11,8 @@
 <meta property="og:title" content="For Her Fitness — Women's Activewear &amp; Fitness Gear | Las Vegas, NV">
 <meta property="og:description" content="Cute workout outfits, yoga leggings, matching workout sets and gym outfits. New drops coming soon. Call (702) 514-0843.">
 <meta property="og:site_name" content="For Her Fitness">
+<meta property="og:image" content="https://forherfitness.com/logo.jpg">
+<link rel="icon" type="image/jpeg" href="logo.jpg">
 <meta name="theme-color" content="#16101a">
 <script type="application/ld+json">
 {
@@ -95,12 +97,12 @@
   }
   .nav{display:flex;align-items:center;justify-content:space-between;padding:13px 0;gap:14px}
   .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
-  .brand-mark{
-    width:44px;height:44px;border-radius:13px;flex:0 0 44px;
-    background:var(--grad);display:flex;align-items:center;justify-content:center;
-    font-weight:900;font-size:19px;color:#fff;letter-spacing:.5px;
-    box-shadow:0 8px 20px rgba(240,67,127,.45);
+  .brand-logo{
+    height:44px;width:auto;display:block;flex:0 0 auto;
+    background:#fff;border-radius:12px;padding:6px 12px;
+    box-shadow:0 8px 20px rgba(0,0,0,.35);
   }
+  @media(max-width:560px){.brand-logo{height:36px;padding:5px 9px}.brand-name{display:none}}
   .brand-name{font-size:19px;font-weight:900;letter-spacing:.3px;line-height:1.12;text-transform:uppercase}
   .brand-name span{display:block;font-size:10.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--blush)}
   .nav-cta{
@@ -294,7 +296,7 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="#">
-      <span class="brand-mark">FHF</span>
+      <img class="brand-logo" src="logo.jpg" alt="For Her Fitness logo" width="1290" height="198">
       <span class="brand-name">For Her Fitness<span>Las Vegas, NV</span></span>
     </a>
     <a class="nav-cta" href="tel:+17025140843">Call (702) 514-0843</a>
